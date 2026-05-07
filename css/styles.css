@@ -1,0 +1,545 @@
+:root {
+
+    --color-primary: #0b3d91;
+    --color-secondary: #072c66;
+    --color-accent: #f4c542;
+
+    --color-light: #f4f7fb;
+    --color-dark: #1e293b;
+    --color-white: #ffffff;
+
+    --shadow-soft: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+}
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background-color: var(--color-light);
+
+    color: var(--color-dark);
+
+    line-height: 1.6;
+
+}
+
+.section-title h2 {
+
+    font-size: 2.5rem;
+    font-weight: bold;
+
+}
+
+.section-title p {
+
+    color: #64748b;
+
+}
+
+
+.topbar {
+
+    background-color: var(--color-secondary);
+
+    color: white;
+
+    padding: 8px 0;
+
+    font-size: 0.9rem;
+
+}
+
+.topbar .container {
+
+    gap: 15px;
+
+}
+
+.custom-navbar {
+
+    background-color: rgba(11, 61, 145, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    padding: 14px 0;
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+
+}
+
+.navbar-brand {
+
+    font-size: 1.2rem;
+
+    letter-spacing: 0.5px;
+
+}
+
+.nav-link {
+
+    margin-left: 10px;
+
+    transition: 0.3s;
+
+}
+
+.nav-link:hover {
+
+    color: var(--color-accent) !important;
+
+}
+
+.hero-section {
+
+    position: relative;
+
+    height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55),
+        rgba(0,0,0,0.65)),
+        url("../assets/img/PUENTE1.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.hero-badge {
+
+    background-color: var(--color-accent);
+
+    color: var(--color-dark);
+
+    padding: 10px 18px;
+
+    border-radius: 50px;
+
+    font-weight: bold;
+
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+.hero-content h1 {
+
+    font-size: 4rem;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-content p {
+
+    font-size: 1.2rem;
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+.hero-content .btn {
+
+    padding: 14px 32px;
+
+    border-radius: 50px;
+
+    transition: 0.3s;
+
+}
+
+.hero-content .btn:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+.btn-success {
+
+    background-color: var(--color-accent);
+
+    border: none;
+
+    color: var(--color-dark);
+
+    font-weight: bold;
+
+}
+
+.btn-success:hover {
+
+    background-color: #ffd95e;
+
+    color: var(--color-dark);
+
+}
+
+.btn-outline-success {
+
+    border: 2px solid var(--color-primary);
+
+    color: var(--color-primary);
+
+}
+
+.btn-outline-success:hover {
+
+    background-color: var(--color-primary);
+
+    border-color: var(--color-primary);
+
+}
+
+
+.stats-section {
+
+    background-color: white;
+
+}
+
+.stat-box {
+
+    background-color: var(--color-white);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: var(--shadow-soft);
+
+}
+
+.stat-box h2 {
+
+    font-size: 2.5rem;
+
+    color: var(--color-primary);
+
+    font-weight: bold;
+
+}
+
+.becas-section {
+
+    background-color: white;
+
+}
+
+.becas-img {
+
+    border-radius: 25px;
+
+    box-shadow: var(--shadow-soft);
+
+}
+
+.badge-becas {
+
+    background-color: var(--color-accent);
+
+    color: var(--color-dark);
+
+    padding: 10px 18px;
+
+    border-radius: 50px;
+
+    font-weight: bold;
+
+    display: inline-block;
+
+}
+
+.becas-section h2 {
+
+    font-size: 2.5rem;
+
+    font-weight: bold;
+
+    color: var(--color-primary);
+
+}
+
+.becas-section p {
+
+    color: #475569;
+
+}
+
+.info-card {
+
+    background-color: white;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    box-shadow: var(--shadow-soft);
+
+    transition: 0.3s;
+
+    height: 100%;
+
+}
+
+.info-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.info-card i {
+
+    font-size: 3rem;
+
+    color: var(--color-primary);
+
+    margin-bottom: 20px;
+
+}
+
+.noticias-section {
+
+    background-color: white;
+
+}
+
+.noticia-card {
+
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-soft);
+
+    transition: 0.3s;
+
+}
+
+.noticia-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.noticia-card img {
+
+    height: 230px;
+
+    object-fit: cover;
+
+}
+
+.noticia-card .card-body {
+
+    padding: 25px;
+
+}
+
+.servicios-section,
+.accesos-section {
+
+    background-color: #eef5f0;
+
+}
+
+.servicio-box {
+
+    background-color: white;
+
+    padding: 35px 20px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: var(--shadow-soft);
+
+    transition: 0.3s;
+
+    cursor: pointer;
+
+    height: 100%;
+
+}
+
+.servicio-box:hover {
+
+    transform: scale(1.05);
+
+}
+
+.servicio-box i {
+
+    font-size: 2.8rem;
+
+    color: var(--color-primary);
+
+    margin-bottom: 15px;
+
+}
+
+.contact-card {
+
+    background-color: white;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    box-shadow: var(--shadow-soft);
+
+}
+
+.form-control {
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+}
+
+.form-control:focus {
+
+    border-color: var(--color-primary);
+
+    box-shadow: 0 0 0 0.2rem rgba(11, 61, 145, 0.2);
+
+}
+
+.footer {
+
+    background-color: var(--color-secondary);
+
+    color: white;
+
+}
+
+.social-icons i {
+
+    font-size: 1.5rem;
+
+    margin-right: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.social-icons i:hover {
+
+    color: var(--color-accent);
+
+}
+
+.back-to-top {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    background-color: var(--color-accent);
+
+    color: var(--color-dark);
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    font-size: 1.2rem;
+
+    box-shadow: var(--shadow-soft);
+
+    transition: 0.3s;
+
+}
+
+.back-to-top:hover {
+
+    transform: translateY(-5px);
+
+}
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+
+        font-size: 2.5rem;
+
+    }
+
+    .section-title h2,
+    .becas-section h2 {
+
+        font-size: 2rem;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .topbar {
+
+        text-align: center;
+
+    }
+
+    .hero-content h1 {
+
+        font-size: 2rem;
+
+    }
+
+}
